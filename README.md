@@ -94,6 +94,8 @@ Microsoft Excel and Power BI. The goal was to create an OLAP cube, demonstrate
 five OLAP operations in Excel and build four interactive Power BI reports
 published to Power BI Service.
 
+POWER BI REPORT
+https://app.powerbi.com/links/OLauL8aaqo?ctid=44e3cf94-19c9-4e32-96c3-14f5bf01391a&pbi_source=linkShare
 ---
 
 ## ✅ What I Did - Step by Step
